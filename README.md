@@ -6,7 +6,7 @@ Plugin Marketplace by **SoftwareEngineering Hauschel** — [hauschel.de](https:/
 
 ### What is a Claude Code Plugin Marketplace?
 
-A Plugin Marketplace is a curated registry of [Claude Code Plugins](https://docs.anthropic.com/en/docs/claude-code/plugins). It allows users to discover and install plugins (such as MCP servers) directly from within Claude Code using the `/install` command — no manual configuration needed.
+A Plugin Marketplace is a curated registry of [Claude Code Plugins](https://docs.anthropic.com/en/docs/claude-code/plugins). It allows users to discover and install plugins (such as MCP servers) directly from within Claude Code using the `/plugin` command — no manual configuration needed.
 
 For details on how marketplaces work, see the [official Plugin documentation](https://docs.anthropic.com/en/docs/claude-code/plugins).
 
@@ -30,37 +30,44 @@ All commands below are run **inside Claude Code** (not in a regular terminal).
 #### Step 1: Add this marketplace
 
 ```
-/install hauschel-ai-tools/claude-code-marketplace
+/plugin marketplace add https://github.com/hauschel-ai-tools/claude-code-marketplace.git
 ```
+
+The marketplace registers under the name `hauschel-plugins`.
 
 #### Step 2: Install a plugin
 
 ```
-/install jdt-mcp-server
+/plugin install jdt-mcp-server@hauschel-plugins
+/plugin install arknet@hauschel-plugins
+```
+
+Then load it into the running session:
+
+```
+/reload-plugins
 ```
 
 #### Step 3: Verify
 
-```
-/mcp
-```
-
-You should see `jdt-mcp-server` listed as a connected MCP server.
+Run `/plugin` and check that the plugin is listed as installed. `/mcp` shows the plugin's MCP server as connected (arknet only once its MCP server is running).
 
 ### Update
 
-To update a plugin to the latest version:
+Fetch the latest plugin versions from the marketplace, then update the plugin from the `/plugin` menu:
 
 ```
-/install jdt-mcp-server
+/plugin marketplace update hauschel-plugins
+/plugin
 ```
+
+Afterwards run `/reload-plugins`.
 
 ### Uninstall
 
-To remove a plugin:
-
 ```
-/uninstall jdt-mcp-server
+/plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin uninstall arknet@hauschel-plugins
 ```
 
 ### License
@@ -73,7 +80,7 @@ This marketplace is licensed under the [Apache License 2.0](LICENSE). Individual
 
 ### Was ist ein Claude Code Plugin Marketplace?
 
-Ein Plugin Marketplace ist ein kuratiertes Verzeichnis von [Claude Code Plugins](https://docs.anthropic.com/en/docs/claude-code/plugins). Er ermoeglicht es, Plugins (z.B. MCP-Server) direkt in Claude Code mit dem `/install`-Befehl zu entdecken und zu installieren — ohne manuelle Konfiguration.
+Ein Plugin Marketplace ist ein kuratiertes Verzeichnis von [Claude Code Plugins](https://docs.anthropic.com/en/docs/claude-code/plugins). Er ermoeglicht es, Plugins (z.B. MCP-Server) direkt in Claude Code mit dem `/plugin`-Befehl zu entdecken und zu installieren — ohne manuelle Konfiguration.
 
 Details zur Funktionsweise findest du in der [offiziellen Plugin-Dokumentation](https://docs.anthropic.com/en/docs/claude-code/plugins).
 
@@ -97,37 +104,44 @@ Alle Befehle werden **in Claude Code** ausgefuehrt (nicht im normalen Terminal).
 #### Schritt 1: Diesen Marketplace hinzufuegen
 
 ```
-/install hauschel-ai-tools/claude-code-marketplace
+/plugin marketplace add https://github.com/hauschel-ai-tools/claude-code-marketplace.git
 ```
+
+Der Marketplace registriert sich unter dem Namen `hauschel-plugins`.
 
 #### Schritt 2: Ein Plugin installieren
 
 ```
-/install jdt-mcp-server
+/plugin install jdt-mcp-server@hauschel-plugins
+/plugin install arknet@hauschel-plugins
+```
+
+Danach in die laufende Session laden:
+
+```
+/reload-plugins
 ```
 
 #### Schritt 3: Pruefen
 
-```
-/mcp
-```
-
-`jdt-mcp-server` sollte als verbundener MCP-Server angezeigt werden.
+`/plugin` aufrufen und pruefen, dass das Plugin als installiert gelistet ist. `/mcp` zeigt den MCP-Server des Plugins als verbunden (bei arknet erst, wenn dessen MCP-Server laeuft).
 
 ### Aktualisieren
 
-Um ein Plugin auf die neueste Version zu aktualisieren:
+Die neuesten Plugin-Versionen aus dem Marketplace holen, dann das Plugin im `/plugin`-Menue aktualisieren:
 
 ```
-/install jdt-mcp-server
+/plugin marketplace update hauschel-plugins
+/plugin
 ```
+
+Anschliessend `/reload-plugins` ausfuehren.
 
 ### Deinstallieren
 
-Um ein Plugin zu entfernen:
-
 ```
-/uninstall jdt-mcp-server
+/plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin uninstall arknet@hauschel-plugins
 ```
 
 ### Lizenz
