@@ -83,7 +83,16 @@ This marketplace used to live at `hauschel-ai-tools/claude-code-marketplace` and
 /plugin install arknet@arknet-open-core
 ```
 
-If you installed a plugin with project or local scope, add the same `--scope project` or `--scope local` to its uninstall and install lines (and commit the updated `.claude/settings.json` for project scope).
+If you installed a plugin with project or local scope, run the switch from your shell instead (not inside Claude Code), with your scope (`project` or `local`) on the plugin and `marketplace add` lines. Example for arknet with project scope:
+
+```
+claude plugin uninstall arknet@hauschel-plugins --scope project
+claude plugin marketplace remove hauschel-plugins
+claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project
+claude plugin install arknet@arknet-open-core --scope project
+```
+
+For project scope, commit the updated `.claude/settings.json` (it then declares the new marketplace and enables the plugin for everyone).
 
 Afterwards run `/reload-plugins`.
 
@@ -163,7 +172,7 @@ Anschliessend `/reload-plugins` ausfuehren.
 
 ### Umstieg von `hauschel-plugins`
 
-Dieser Marketplace hiess frueher `hauschel-ai-tools/claude-code-marketplace` und registrierte sich als `hauschel-plugins`. So stellst du eine bestehende Installation um (Zeilen fuer nicht genutzte Plugins weglassen):
+Dieser Marketplace lag frueher unter `hauschel-ai-tools/claude-code-marketplace` und war als `hauschel-plugins` registriert. So stellst du eine bestehende Installation um (Zeilen fuer nicht genutzte Plugins weglassen):
 
 ```
 /plugin uninstall jdt-mcp-server@hauschel-plugins
@@ -174,7 +183,16 @@ Dieser Marketplace hiess frueher `hauschel-ai-tools/claude-code-marketplace` und
 /plugin install arknet@arknet-open-core
 ```
 
-Hast du ein Plugin mit Projekt- oder lokalem Scope installiert, ergaenze in dessen uninstall- und install-Zeile dasselbe `--scope project` bzw. `--scope local` (bei Projekt-Scope danach die geaenderte `.claude/settings.json` committen).
+Hast du ein Plugin mit Projekt- oder lokalem Scope installiert, fuehre die Umstellung stattdessen in der Shell aus (nicht in Claude Code), mit deinem Scope (`project` oder `local`) in den Plugin-Zeilen und bei `marketplace add`. Beispiel fuer arknet mit Projekt-Scope:
+
+```
+claude plugin uninstall arknet@hauschel-plugins --scope project
+claude plugin marketplace remove hauschel-plugins
+claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project
+claude plugin install arknet@arknet-open-core --scope project
+```
+
+Bei Projekt-Scope danach die geaenderte `.claude/settings.json` committen (sie deklariert dann den neuen Marketplace und aktiviert das Plugin fuer alle).
 
 Anschliessend `/reload-plugins` ausfuehren.
 
