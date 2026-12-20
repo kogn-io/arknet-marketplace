@@ -1,6 +1,6 @@
-# Claude Code Plugin Marketplace
+# arknet Open Core — Claude Code Plugin Marketplace
 
-Plugin Marketplace by **SoftwareEngineering Hauschel** — [hauschel.de](https://hauschel.de)
+The open-core plugin marketplace of [arknet](https://github.com/kogn-io/arknet), maintained by **kogn.io**.
 
 ## English
 
@@ -30,16 +30,16 @@ All commands below are run **inside Claude Code** (not in a regular terminal).
 #### Step 1: Add this marketplace
 
 ```
-/plugin marketplace add https://github.com/hauschel-ai-tools/claude-code-marketplace.git
+/plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
 ```
 
-The marketplace registers under the name `hauschel-plugins`.
+The marketplace registers under the name `arknet-open-core`.
 
 #### Step 2: Install a plugin
 
 ```
-/plugin install jdt-mcp-server@hauschel-plugins
-/plugin install arknet@hauschel-plugins
+/plugin install jdt-mcp-server@arknet-open-core
+/plugin install arknet@arknet-open-core
 ```
 
 Then load it into the running session:
@@ -57,7 +57,7 @@ Run `/plugin` and check that the plugin is listed as installed. `/mcp` shows the
 Fetch the latest plugin versions from the marketplace, then update the plugin from the `/plugin` menu:
 
 ```
-/plugin marketplace update hauschel-plugins
+/plugin marketplace update arknet-open-core
 /plugin
 ```
 
@@ -66,8 +66,8 @@ Afterwards run `/reload-plugins`.
 ### Uninstall
 
 ```
-/plugin uninstall jdt-mcp-server@hauschel-plugins
-/plugin uninstall arknet@hauschel-plugins
+/plugin uninstall jdt-mcp-server@arknet-open-core
+/plugin uninstall arknet@arknet-open-core
 ```
 
 ### License
@@ -104,16 +104,16 @@ Alle Befehle werden **in Claude Code** ausgefuehrt (nicht im normalen Terminal).
 #### Schritt 1: Diesen Marketplace hinzufuegen
 
 ```
-/plugin marketplace add https://github.com/hauschel-ai-tools/claude-code-marketplace.git
+/plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
 ```
 
-Der Marketplace registriert sich unter dem Namen `hauschel-plugins`.
+Der Marketplace registriert sich unter dem Namen `arknet-open-core`.
 
 #### Schritt 2: Ein Plugin installieren
 
 ```
-/plugin install jdt-mcp-server@hauschel-plugins
-/plugin install arknet@hauschel-plugins
+/plugin install jdt-mcp-server@arknet-open-core
+/plugin install arknet@arknet-open-core
 ```
 
 Danach in die laufende Session laden:
@@ -131,7 +131,7 @@ Danach in die laufende Session laden:
 Die neuesten Plugin-Versionen aus dem Marketplace holen, dann das Plugin im `/plugin`-Menue aktualisieren:
 
 ```
-/plugin marketplace update hauschel-plugins
+/plugin marketplace update arknet-open-core
 /plugin
 ```
 
@@ -140,8 +140,8 @@ Anschliessend `/reload-plugins` ausfuehren.
 ### Deinstallieren
 
 ```
-/plugin uninstall jdt-mcp-server@hauschel-plugins
-/plugin uninstall arknet@hauschel-plugins
+/plugin uninstall jdt-mcp-server@arknet-open-core
+/plugin uninstall arknet@arknet-open-core
 ```
 
 ### Lizenz
@@ -152,4 +152,4 @@ Dieser Marketplace steht unter der [Apache License 2.0](LICENSE). Einzelne Plugi
 
 ## Maintainer
 
-SoftwareEngineering Hauschel — [hauschel.de](https://hauschel.de)
+kogn.io

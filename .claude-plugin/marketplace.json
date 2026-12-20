@@ -1,11 +1,11 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "hauschel-plugins",
+  "name": "arknet-open-core",
   "owner": {
-    "name": "SoftwareEngineering Hauschel"
+    "name": "kogn.io"
   },
   "metadata": {
-    "description": "Hauschel's Plugin Marketplace — Claude Code Plugins und MCP-Server von SoftwareEngineering Hauschel"
+    "description": "arknet Open Core — Claude Code plugins for DDD architecture modelling with arknet and Java development with Eclipse JDT"
   },
   "plugins": [
     {
