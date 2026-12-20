@@ -72,16 +72,18 @@ Afterwards run `/reload-plugins`.
 
 ### Migrating from `hauschel-plugins`
 
-This marketplace used to be `hauschel-ai-tools/claude-code-marketplace`, registered as `hauschel-plugins`. To switch an existing installation (skip the lines for plugins you do not use):
+This marketplace used to live at `hauschel-ai-tools/claude-code-marketplace` and was registered as `hauschel-plugins`. To switch an existing installation (skip the lines for plugins you do not use):
 
 ```
-/plugin uninstall arknet@hauschel-plugins
 /plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin uninstall arknet@hauschel-plugins
 /plugin marketplace remove hauschel-plugins
 /plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
-/plugin install arknet@arknet-open-core
 /plugin install jdt-mcp-server@arknet-open-core
+/plugin install arknet@arknet-open-core
 ```
+
+If you installed a plugin with project or local scope, add the same `--scope project` or `--scope local` to its uninstall and install lines (and commit the updated `.claude/settings.json` for project scope).
 
 Afterwards run `/reload-plugins`.
 
@@ -164,13 +166,15 @@ Anschliessend `/reload-plugins` ausfuehren.
 Dieser Marketplace hiess frueher `hauschel-ai-tools/claude-code-marketplace` und registrierte sich als `hauschel-plugins`. So stellst du eine bestehende Installation um (Zeilen fuer nicht genutzte Plugins weglassen):
 
 ```
-/plugin uninstall arknet@hauschel-plugins
 /plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin uninstall arknet@hauschel-plugins
 /plugin marketplace remove hauschel-plugins
 /plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
-/plugin install arknet@arknet-open-core
 /plugin install jdt-mcp-server@arknet-open-core
+/plugin install arknet@arknet-open-core
 ```
+
+Hast du ein Plugin mit Projekt- oder lokalem Scope installiert, ergaenze in dessen uninstall- und install-Zeile dasselbe `--scope project` bzw. `--scope local` (bei Projekt-Scope danach die geaenderte `.claude/settings.json` committen).
 
 Anschliessend `/reload-plugins` ausfuehren.
 
