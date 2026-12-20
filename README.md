@@ -91,7 +91,7 @@ If the remove line reports that `hauschel-plugins` is not declared in project se
 claude plugin uninstall arknet@hauschel-plugins --scope local
 ```
 
-If the project's `.claude/settings.json` also declares `hauschel-plugins`, additionally run `claude plugin marketplace remove hauschel-plugins --scope project` and `claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project` there, then commit it.
+If the project's `.claude/settings.json` also declares `hauschel-plugins`, additionally run `claude plugin marketplace remove hauschel-plugins --scope project` and `claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project` there, then commit the updated `.claude/settings.json`.
 
 **3. Your user settings** (inside Claude Code; skip the uninstall/install lines for plugins you have not installed with user scope):
 
