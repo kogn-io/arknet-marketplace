@@ -70,6 +70,21 @@ Afterwards run `/reload-plugins`.
 /plugin uninstall arknet@arknet-open-core
 ```
 
+### Migrating from `hauschel-plugins`
+
+This marketplace used to be `hauschel-ai-tools/claude-code-marketplace`, registered as `hauschel-plugins`. To switch an existing installation (skip the lines for plugins you do not use):
+
+```
+/plugin uninstall arknet@hauschel-plugins
+/plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin marketplace remove hauschel-plugins
+/plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
+/plugin install arknet@arknet-open-core
+/plugin install jdt-mcp-server@arknet-open-core
+```
+
+Afterwards run `/reload-plugins`.
+
 ### License
 
 This marketplace is licensed under the [Apache License 2.0](LICENSE). Individual plugins may have their own licenses — check the respective plugin repositories for details.
@@ -143,6 +158,21 @@ Anschliessend `/reload-plugins` ausfuehren.
 /plugin uninstall jdt-mcp-server@arknet-open-core
 /plugin uninstall arknet@arknet-open-core
 ```
+
+### Umstieg von `hauschel-plugins`
+
+Dieser Marketplace hiess frueher `hauschel-ai-tools/claude-code-marketplace` und registrierte sich als `hauschel-plugins`. So stellst du eine bestehende Installation um (Zeilen fuer nicht genutzte Plugins weglassen):
+
+```
+/plugin uninstall arknet@hauschel-plugins
+/plugin uninstall jdt-mcp-server@hauschel-plugins
+/plugin marketplace remove hauschel-plugins
+/plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git
+/plugin install arknet@arknet-open-core
+/plugin install jdt-mcp-server@arknet-open-core
+```
+
+Anschliessend `/reload-plugins` ausfuehren.
 
 ### Lizenz
 
