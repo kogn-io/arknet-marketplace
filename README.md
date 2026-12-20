@@ -83,13 +83,15 @@ claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git 
 claude plugin install arknet@arknet-open-core --scope project
 ```
 
-Then commit the updated `.claude/settings.json`.
+If the remove line reports that `hauschel-plugins` is not declared in project settings, ignore it and continue. Then commit the updated `.claude/settings.json`.
 
 **2. Projects with local scope** (shell, in each such project directory) — uninstall now, reinstall after step 3:
 
 ```
 claude plugin uninstall arknet@hauschel-plugins --scope local
 ```
+
+If the project's `.claude/settings.json` also declares `hauschel-plugins`, additionally run `claude plugin marketplace remove hauschel-plugins --scope project` and `claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project` there, then commit it.
 
 **3. Your user settings** (inside Claude Code; skip the uninstall/install lines for plugins you have not installed with user scope):
 
@@ -106,7 +108,7 @@ claude plugin uninstall arknet@hauschel-plugins --scope local
 claude plugin install arknet@arknet-open-core --scope local
 ```
 
-Afterwards run `/reload-plugins` in any running Claude Code session (or start a new one).
+Afterwards run `/reload-plugins` in every running Claude Code session (or start a new one).
 
 ### License
 
@@ -195,13 +197,15 @@ claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git 
 claude plugin install arknet@arknet-open-core --scope project
 ```
 
-Danach die geaenderte `.claude/settings.json` committen.
+Meldet die remove-Zeile, dass `hauschel-plugins` nicht in den Projekt-Einstellungen deklariert ist, ignorieren und weitermachen. Danach die geaenderte `.claude/settings.json` committen.
 
 **2. Projekte mit lokalem Scope** (Shell, im jeweiligen Projektordner) — jetzt deinstallieren, nach Schritt 3 neu installieren:
 
 ```
 claude plugin uninstall arknet@hauschel-plugins --scope local
 ```
+
+Deklariert die `.claude/settings.json` des Projekts ebenfalls `hauschel-plugins`, dort zusaetzlich `claude plugin marketplace remove hauschel-plugins --scope project` und `claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project` ausfuehren und die Datei committen.
 
 **3. Deine Benutzer-Einstellungen** (in Claude Code; uninstall-/install-Zeilen fuer Plugins weglassen, die du nicht im Benutzer-Scope installiert hast):
 
@@ -218,7 +222,7 @@ claude plugin uninstall arknet@hauschel-plugins --scope local
 claude plugin install arknet@arknet-open-core --scope local
 ```
 
-Anschliessend in einer laufenden Claude-Code-Session `/reload-plugins` ausfuehren (oder eine neue starten).
+Anschliessend in jeder laufenden Claude-Code-Session `/reload-plugins` ausfuehren (oder eine neue starten).
 
 ### Lizenz
 
