@@ -87,14 +87,13 @@ If you installed a plugin with project or local scope, run the switch from your 
 
 ```
 claude plugin uninstall arknet@hauschel-plugins --scope project
-claude plugin marketplace remove hauschel-plugins
 claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project
 claude plugin install arknet@arknet-open-core --scope project
 ```
 
-For project scope, commit the updated `.claude/settings.json` (it then declares the new marketplace and enables the plugin for everyone).
+For project scope, commit the updated `.claude/settings.json` (it then declares the new marketplace and enables the plugin for everyone). Repeat this for every project and scope that uses the plugins (`marketplace add` only once per scope), and remove the old marketplace once at the very end: `claude plugin marketplace remove hauschel-plugins` (without `--scope` it is removed from every scope).
 
-Afterwards run `/reload-plugins`.
+Afterwards run `/reload-plugins` in any running Claude Code session (or start a new one).
 
 ### License
 
@@ -187,14 +186,13 @@ Hast du ein Plugin mit Projekt- oder lokalem Scope installiert, fuehre die Umste
 
 ```
 claude plugin uninstall arknet@hauschel-plugins --scope project
-claude plugin marketplace remove hauschel-plugins
 claude plugin marketplace add https://github.com/kogn-io/arknet-marketplace.git --scope project
 claude plugin install arknet@arknet-open-core --scope project
 ```
 
-Bei Projekt-Scope danach die geaenderte `.claude/settings.json` committen (sie deklariert dann den neuen Marketplace und aktiviert das Plugin fuer alle).
+Bei Projekt-Scope danach die geaenderte `.claude/settings.json` committen (sie deklariert dann den neuen Marketplace und aktiviert das Plugin fuer alle). Das fuer jedes Projekt und jeden Scope wiederholen, der die Plugins nutzt (`marketplace add` nur einmal je Scope), und den alten Marketplace erst ganz am Schluss einmal entfernen: `claude plugin marketplace remove hauschel-plugins` (ohne `--scope` entfernt das ihn aus allen Scopes).
 
-Anschliessend `/reload-plugins` ausfuehren.
+Anschliessend in einer laufenden Claude-Code-Session `/reload-plugins` ausfuehren (oder eine neue starten).
 
 ### Lizenz
 
